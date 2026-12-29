@@ -76,7 +76,7 @@ tests/              Search and display tests
 
 ## Run it locally
 
-```
+```bash
 python3 -m http.server 8000
 ```
 
@@ -84,7 +84,7 @@ Open [http://localhost:8000](http://localhost:8000).
 
 To run the tests (Node.js 18 or newer):
 
-```
+```bash
 npm test
 ```
 
@@ -98,10 +98,10 @@ All 17 automated tests pass, covering search logic, ranking, filtering, typo tol
 - The data gives no reason or date for a status change, so none is shown.
 - The logo is loaded from filesure.in.
 
-## Working with AI
+## Development and Testing
 
-Claude was used for implementation, with ChatGPT also used for technical discussions, code review and testing assistance.
+The project was developed iteratively using AI-assisted development, with continuous testing, feedback and improvements.
 
 One mistake worth noting: paid-up capital was blank because the code used the wrong column name. The search tests passed because none of them checked what the page displayed. A regression test now covers this and verifies the generated company details for all 600 records.
 
-The project-related AI conversation records should be provided as required by the assignment.
+AI conversation records are provided separately as part of the assessment submission.
